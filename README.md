@@ -9,6 +9,7 @@ Industrial engineering student. I build web apps with AI tools, and I help found
 **Writing**
 - [I audited my own live Supabase app before promoting it](https://dev.to/kushoevskiv/i-audited-my-own-live-supabase-app-before-promoting-it-heres-what-i-found-3n55)
 - [I had a backup for my Supabase app. Then I actually tried to open it.](https://dev.to/kushoevskiv/i-had-a-backup-for-my-supabase-app-then-i-actually-tried-to-open-it-he7)
+- [I moved a Lovable Cloud app to my own Supabase. 3 things would have broken the restore.](https://dev.to/kushoevskiv/i-moved-a-lovable-cloud-app-to-my-own-supabase-3-things-would-have-broken-the-restore-2bgj)
 - [Security audit case study: 9 issues found and fixed](https://gist.github.com/kushoevskiv/2b903ab2c462d27de8d68fcce764a2b1)
 
 **Stack:** Next.js · React · TypeScript · Supabase / Postgres · Python (FastAPI) · GitHub Actions · Vercel · Render · Cloudflare
